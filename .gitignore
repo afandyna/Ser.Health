@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Project specific
+node_bin/
+.env
+.env.local
+.env.*
+.agent/
+supabase/.temp/
