@@ -95,7 +95,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       <footer className="pb-20 border-t bg-muted/50">
         <div className="container px-4 py-6 text-center text-xs text-muted-foreground space-y-1">
           <p>{t("footerDisclaimer")}</p>
-          <p>{t("supportContact")}</p>
+          <p>{/*t("supportContact")*/}</p>
           <p>{t("privacyNotice")}</p>
         </div>
       </footer>
